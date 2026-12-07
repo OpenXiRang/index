@@ -1,12 +1,34 @@
-# index
+<div align="center">
 
-Catalogue of the OpenXiRang (`spec: '0.3'`) IP library on Tape-Out:
+<h1>index</h1>
 
-- **Buses & Fabric**: `hwcore`, `amba`, `tilelink`, `wishbone`, `noc`, `bus-bridge`, `cdc`, `reset-sync`
-- **Peripherals & PHY**: `uart`, `gpio`, `spi`, `i2c`, `i3c`, `pwm`, `timer`, `wdt`, `rtc`, `dma`, `aclint`, `aplic`, `mbox`, `usb2`, `usb3`, `typec`, `eth`, `emac`, `eswitch`, `erouter`, `crypto`, `npu`, `dram`, `sram`, `cache`
-- **ECOS 55nm PDK & Macros**: `pdk-ecos55`, `sram-ecos55`, `pll-ecos55`, `ddr-ecos55`
-- **Cores**: `rvcore` (with `rvfi`, `rvdbg`), plus upstream blackbox wrappers (`picorv32`, `serv`, `ibex`, `cv32e40p`, `cva6`, `hazard3`, `cores-veer-el2`, `gf180mcu-kianv-rv32ima-sv32`, `open-la500`, `ao486`, `nop-plus`, `vortex`, `tiny-gpu`, etc.)
-- **SoC Kits**: `soc-mcu`, `soc-mpu`, `soc-smp`, `soc-amp` (heterogeneous big.LITTLE + OS verification), `soc-switch`
-- **ECOS 2610 Shuttle**: `to2610-kvc`, `to2610-amp` (KianV + Hazard3 big.LITTLE), `to2610-smp`, `to2610-smt`, `to2610-noc`, `to2610-router`, `to2610-switch`, `to2610-npu`, `to2610-gpu`, `to2610-soc`
+<a href="https://github.com/Tape-Out/xrspec"><img alt="spec" src="https://img.shields.io/badge/spec-v0.3-4C6A92?style=flat-square"></a>
+<a href="LICENSE-MIT"><img alt="MIT" src="https://img.shields.io/badge/MIT-5E81AC?style=flat-square"></a>
+<a href="LICENSE-APACHE"><img alt="Apache-2.0" src="https://img.shields.io/badge/Apache--2.0-6D8CB5?style=flat-square"></a>
+<a href="LICENSE-MULAN"><img alt="MulanPSL-2.0" src="https://img.shields.io/badge/MulanPSL--2.0-8FC6D6?style=flat-square"></a>
 
-![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0%20OR%20MulanPSL--2.0-blue)
+<sub>Central package catalogue of the Tape-Out hardware IP library.</sub>
+
+</div>
+
+<hr>
+
+<h3>Catalogue</h3>
+
+<div align="center">
+<table>
+<tr><th align="center" valign="middle"><small>Category</small></th><th align="center" valign="middle"><small>Packages</small></th></tr>
+<tr><td align="center" valign="middle"><small>Contracts &amp; Buses</small></td><td align="center" valign="middle"><small><code>hwcore</code> · <code>amba</code> · <code>tilelink</code> · <code>wishbone</code> · <code>bridge</code> · <code>noc</code></small></td></tr>
+<tr><td align="center" valign="middle"><small>Peripherals &amp; I/O</small></td><td align="center" valign="middle"><small><code>uart</code> · <code>spi</code> · <code>spis</code> · <code>i2c</code> · <code>i3c</code> · <code>can</code> · <code>gpio</code> · <code>pwm</code> · <code>timer</code> · <code>wdt</code> · <code>rtc</code> · <code>onew</code> · <code>ps2</code> · <code>qei</code> · <code>pinmux</code> · <code>archinfo</code></small></td></tr>
+<tr><td align="center" valign="middle"><small>System &amp; Memory</small></td><td align="center" valign="middle"><small><code>aclint</code> · <code>aplic</code> · <code>imsic</code> · <code>mbox</code> · <code>dma</code> · <code>pmu</code> · <code>rcu</code> · <code>sram</code> · <code>rom</code> · <code>cache</code> · <code>qmem</code> · <code>sdram</code> · <code>sdhci</code> · <code>nand</code> · <code>ddrc</code></small></td></tr>
+<tr><td align="center" valign="middle"><small>High-Speed &amp; Media</small></td><td align="center" valign="middle"><small><code>usb2</code> · <code>usb3</code> · <code>typec</code> · <code>pcie</code> · <code>serdes</code> · <code>i2s</code> · <code>pdm</code> · <code>dvp</code> · <code>lcdc</code> · <code>emac</code> · <code>eswitch</code> · <code>erouter</code> · <code>crypto</code> · <code>gzip</code> · <code>npu</code> · <code>yolo</code></small></td></tr>
+<tr><td align="center" valign="middle"><small>Cores &amp; PDK</small></td><td align="center" valign="middle"><small><code>rvcore</code> · <code>rvdbg</code> · <code>rvfi</code> · <code>pdk</code> · upstream blackbox wrappers</small></td></tr>
+<tr><td align="center" valign="middle"><small>SoCs &amp; Chips</small></td><td align="center" valign="middle"><small><code>soc-mcu</code> · <code>soc-mpu</code> · <code>soc-smp</code> · <code>soc-amp</code> · <code>soc-switch</code> · <code>to2610-*</code></small></td></tr>
+</table>
+</div>
+
+<hr>
+
+<h3>License</h3>
+
+Licensed under [MIT](LICENSE-MIT), [Apache-2.0](LICENSE-APACHE), or [MulanPSL-2.0](LICENSE-MULAN).
