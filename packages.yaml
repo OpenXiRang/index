@@ -1094,3 +1094,13 @@ packages:
     subdir: .
     layer: L5
     spec: '2.0'
+  soc-iot:
+    repo: examples
+    subdir: soc/iot
+    stratum: L6
+    spec: '2.0'
+  soc-edge:
+    repo: examples
+    subdir: soc/edge
+    stratum: L6
+    spec: '2.0'
