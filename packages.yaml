@@ -475,10 +475,9 @@ packages:
     stratum: L4
     spec: '2.0'
   micore:
-    repo: micore
+    repo: mpcore
     subdir: .
-    stratum: L4
-    spec: '2.0'
+    replaced_by: mpcore
   mil1553:
     repo: ipserial
     subdir: packages/mil1553
@@ -1103,6 +1102,11 @@ packages:
     spec: '2.0'
   yolo26n:
     repo: yolo26n
+    subdir: .
+    stratum: L4
+    spec: '2.0'
+  mpcore:
+    repo: mpcore
     subdir: .
     stratum: L4
     spec: '2.0'
