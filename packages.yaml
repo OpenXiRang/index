@@ -804,11 +804,10 @@ packages:
     stratum: L4
     spec: '2.0'
   spis:
-    repo: spis
-    subdir: .
-    spec: '0.3'
-    legacy: true
-    replaced_by: spi
+    repo: ipserial
+    subdir: packages/spi/variants/spis
+    layer: L4
+    spec: '2.0'
   sram:
     repo: ipmem
     subdir: packages/sram
