@@ -1,0 +1,1027 @@
+index: 1
+packages:
+  .github:
+    repo: .github
+    subdir: .
+    stratum: X-Ops
+    spec: '2.0'
+  aacore:
+    repo: aacore
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  aclint:
+    repo: aclint
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  acpi:
+    repo: acpi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  adc:
+    repo: adc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ahci:
+    repo: ahci
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ainfo:
+    repo: ainfo
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  alerthdl:
+    repo: alerthdl
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  amba:
+    repo: amba
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  ao486:
+    repo: ao486
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  apic:
+    repo: apic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  aplic:
+    repo: aplic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ata:
+    repo: ata
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  avalon:
+    repo: avalon
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  bridge:
+    repo: bridge
+    subdir: .
+    spec: '2.0'
+    stratum: L3b
+  busprobe:
+    repo: busprobe
+    subdir: .
+    spec: '2.0'
+    stratum: L3b
+  cache:
+    repo: ipcoh
+    subdir: packages/cache
+    stratum: L4
+    spec: '2.0'
+  can:
+    repo: can
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  chipyard:
+    repo: chipyard
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cmos:
+    repo: cmos
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cohdir:
+    repo: ipcoh
+    subdir: packages/cohdir
+    stratum: L4
+    spec: '2.0'
+  cordic:
+    repo: cordic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  crc:
+    repo: crc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  croc:
+    repo: croc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  crypto:
+    repo: crypto
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  csrng:
+    repo: csrng
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cv32e40p:
+    repo: cv32e40p
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cva6:
+    repo: cva6
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cvfpu:
+    repo: cvfpu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  cxl:
+    repo: cxl
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  dac:
+    repo: dac
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ddrc:
+    repo: ddrc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  dma:
+    repo: dma
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  dvp:
+    repo: dvp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  e1000:
+    repo: e1000
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  efuse:
+    repo: efuse
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ela:
+    repo: ipdebug
+    subdir: packages/ela
+    stratum: L4
+    spec: '2.0'
+  emac:
+    repo: emac
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  erouter:
+    repo: erouter
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  espi:
+    repo: espi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  eswitch:
+    repo: eswitch
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  eth10g:
+    repo: eth10g
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  etherbone:
+    repo: etherbone
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  evunit:
+    repo: evunit
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  fec:
+    repo: fec
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  fft:
+    repo: fft
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  fir:
+    repo: fir
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  fpgatarget:
+    repo: fpgatarget
+    subdir: .
+    spec: '2.0'
+    stratum: X-Target
+  fwcfg:
+    repo: fwcfg
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  gic:
+    repo: gic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  gpio:
+    repo: gpio
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  grtc:
+    repo: grtc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  gzip:
+    repo: gzip
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hazard3:
+    repo: hazard3
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hda:
+    repo: hda
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hdmi:
+    repo: hdmi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hpet:
+    repo: hpet
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  htif:
+    repo: htif
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hwcore:
+    repo: hwcore
+    subdir: .
+    spec: '0.1'
+    legacy: true
+  hwpe:
+    repo: hwpe
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  hyperbus:
+    repo: hyperbus
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  i2c:
+    repo: i2c
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  i2s:
+    repo: i2s
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  i3c:
+    repo: i3c
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ibex:
+    repo: ibex
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  idma:
+    repo: idma
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  imsic:
+    repo: imsic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  index:
+    repo: index
+    subdir: .
+    stratum: X-Ops
+    spec: '2.0'
+  iommu:
+    repo: ipcoh
+    subdir: packages/iommu
+    stratum: L4
+    spec: '2.0'
+  iopmp:
+    repo: ipcoh
+    subdir: packages/iopmp
+    stratum: L4
+    spec: '2.0'
+  ipmi:
+    repo: ipmi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  iso7816:
+    repo: iso7816
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ivshmem:
+    repo: ivshmem
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  jesd204:
+    repo: jesd204
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  jpeg:
+    repo: jpeg
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  keymgr:
+    repo: keymgr
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  kianv:
+    repo: kianv
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  kianv-soc:
+    repo: kianv-soc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  kmac:
+    repo: kmac
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  la500:
+    repo: la500
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  lacore:
+    repo: lacore
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  lcctrl:
+    repo: lcctrl
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  lcdc:
+    repo: lcdc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  litex:
+    repo: litex
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  lpic:
+    repo: lpic
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  lupio:
+    repo: lupio
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  mbox:
+    repo: mbox
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  miaow:
+    repo: miaow
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  micore:
+    repo: micore
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  mil1553:
+    repo: mil1553
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  mipi:
+    repo: mipi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  nand:
+    repo: nand
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ne16:
+    repo: ne16
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  noc:
+    repo: noc
+    subdir: .
+    spec: '2.0'
+    stratum: L3b
+  nopp:
+    repo: nopp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  npu:
+    repo: npu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  nvme:
+    repo: nvme
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  obi:
+    repo: obi
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  onew:
+    repo: onew
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  opentitan:
+    repo: opentitan
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  otbn:
+    repo: otbn
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pattgen:
+    repo: pattgen
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pcie:
+    repo: pcie
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pcihost:
+    repo: pcihost
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pcs:
+    repo: pcs
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pdkics55:
+    repo: pdkics55
+    subdir: .
+    spec: '2.0'
+    stratum: X-Target
+  pdkihp130:
+    repo: pdkihp130
+    subdir: .
+    spec: '2.0'
+    stratum: X-Target
+  pdksky130:
+    repo: pdksky130
+    subdir: .
+    spec: '2.0'
+    stratum: X-Target
+  pdm:
+    repo: pdm
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pflash:
+    repo: pflash
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  picorv32:
+    repo: picorv32
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pinmux:
+    repo: pinmux
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pit:
+    repo: pit
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pl011:
+    repo: pl011
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pmu:
+    repo: pmu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pqc:
+    repo: pqc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ps2:
+    repo: ps2
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  puf:
+    repo: puf
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pulp:
+    repo: pulp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  pwm:
+    repo: pwm
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  qei:
+    repo: qei
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  qmem:
+    repo: qmem
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rcu:
+    repo: rcu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rng:
+    repo: rng
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rocc:
+    repo: rocc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rom:
+    repo: rom
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rtc:
+    repo: rtc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rvcore:
+    repo: rvcore
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rvdbg:
+    repo: ipdebug
+    subdir: packages/rvdbg
+    stratum: L4
+    spec: '2.0'
+  rvfi:
+    repo: rvfi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  rvtrace:
+    repo: ipdebug
+    subdir: packages/rvtrace
+    stratum: L4
+    spec: '2.0'
+  sata:
+    repo: sata
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  scsi:
+    repo: scsi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  sdhci:
+    repo: sdhci
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  sdram:
+    repo: sdram
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  sdspi:
+    repo: sdspi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  serdes:
+    repo: serdes
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  serv:
+    repo: serv
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  simbehav:
+    repo: simbehav
+    subdir: .
+    spec: '2.0'
+    stratum: X-Target
+  smbus:
+    repo: smbus
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-amp:
+    repo: soc-amp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-mcu:
+    repo: soc-mcu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-mpu:
+    repo: soc-linux
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-noc:
+    repo: soc-noc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-router:
+    repo: soc-router
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-smp:
+    repo: soc-smp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  soc-switch:
+    repo: soc-switch
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  spacewire:
+    repo: spacewire
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  spdif:
+    repo: spdif
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  spi:
+    repo: spi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  spis:
+    repo: spis
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  sram:
+    repo: sram
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  syscon:
+    repo: syscon
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  sysrst:
+    repo: sysrst
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tdc:
+    repo: tdc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tilelink:
+    repo: tilelink
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  timer:
+    repo: timer
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tiny-gpu:
+    repo: tiny-gpu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tinyqv:
+    repo: tinyqv
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-amp:
+    repo: to2610-amp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-gpu:
+    repo: to2610-gpu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-kvc:
+    repo: to2610-kvc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-noc:
+    repo: to2610-noc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-npu:
+    repo: to2610-npu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-router:
+    repo: to2610-router
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-rvv:
+    repo: to2610-rvv
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-smp:
+    repo: to2610-smp
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-smt:
+    repo: to2610-smt
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-soc:
+    repo: to2610-soc
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-switch:
+    repo: to2610-switch
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-u2s:
+    repo: to2610-u2s
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-whisper:
+    repo: to2610-whisper
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  to2610-yolo26n:
+    repo: to2610-yolo26n
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tpm:
+    repo: tpm
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  tsi:
+    repo: tsi
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  typec:
+    repo: typec
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  uart:
+    repo: uart
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  uart16550:
+    repo: uart16550
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ucie:
+    repo: ucie
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  udma:
+    repo: udma
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  ufs:
+    repo: ufs
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  usb2:
+    repo: usb2
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  usb3:
+    repo: usb3
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  veer:
+    repo: veer
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  verify:
+    repo: verify
+    subdir: .
+    stratum: X-Verify
+    spec: '2.0'
+  verigpu:
+    repo: verigpu
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  vga:
+    repo: vga
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  virtio:
+    repo: virtio
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  vortex:
+    repo: vortex
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  wdt:
+    repo: wdt
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  whisper:
+    repo: whisper
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  wishbone:
+    repo: wishbone
+    subdir: .
+    spec: '2.0'
+    stratum: L3a
+  xbar:
+    repo: xbar
+    subdir: .
+    spec: '2.0'
+    stratum: L3b
+  xhci:
+    repo: xhci
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  xiangshan:
+    repo: xiangshan
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  xirang:
+    repo: xirang
+    subdir: .
+    stratum: L0b
+    spec: '2.0'
+  xrabi:
+    repo: xrabi
+    subdir: .
+    spec: '2.0'
+    stratum: L1
+  xrchan:
+    repo: xrchan
+    subdir: .
+    spec: '2.0'
+    stratum: L2
+  xrmath:
+    repo: xrmath
+    subdir: .
+    spec: '2.0'
+    stratum: L2
+  xrphy:
+    repo: xrphy
+    subdir: .
+    spec: '2.0'
+    stratum: L2
+  xrskel:
+    repo: xrskel
+    subdir: .
+    stratum: L0b
+    spec: '2.0'
+  xrspec:
+    repo: xrspec
+    subdir: .
+    stratum: L0a
+    spec: '2.0'
+  xrtrust:
+    repo: xrtrust
+    subdir: .
+    spec: '2.0'
+    stratum: L2
+  xxcore:
+    repo: xxcore
+    subdir: .
+    spec: '0.3'
+    legacy: true
+  yolo26n:
+    repo: yolo26n
+    subdir: .
+    spec: '0.3'
+    legacy: true
