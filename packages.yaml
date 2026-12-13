@@ -749,44 +749,38 @@ packages:
   soc-amp:
     repo: examples
     subdir: soc/amp
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   soc-mcu:
     repo: examples
     subdir: soc/mcu
-    stratum: L6
+    layer: L6
     spec: '2.0'
   soc-mpu:
     repo: examples
     subdir: soc/mpu
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   soc-noc:
     repo: examples
     subdir: soc/noc
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   soc-router:
     repo: examples
     subdir: soc/router
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   soc-smp:
     repo: examples
     subdir: soc/smp
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   soc-switch:
     repo: examples
     subdir: soc/switch
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   spacewire:
     repo: ipserial
     subdir: packages/spacewire
@@ -852,87 +846,73 @@ packages:
   to2610-amp:
     repo: examples
     subdir: to2610/amp
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-gpu:
     repo: examples
     subdir: to2610/gpu
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-kvc:
     repo: examples
     subdir: to2610/kvc
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-noc:
     repo: examples
     subdir: to2610/noc
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-npu:
     repo: examples
     subdir: to2610/npu
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-router:
     repo: examples
     subdir: to2610/router
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-rvv:
     repo: examples
     subdir: to2610/rvv
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-smp:
     repo: examples
     subdir: to2610/smp
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-smt:
     repo: examples
     subdir: to2610/smt
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-soc:
     repo: examples
     subdir: to2610/soc
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-switch:
     repo: examples
     subdir: to2610/switch
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-u2s:
     repo: examples
     subdir: to2610/u2s
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-whisper:
     repo: examples
     subdir: to2610/whisper
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   to2610-yolo26n:
     repo: examples
     subdir: to2610/yolo26n
-    stratum: L6
-    spec: '0.3'
-    legacy: true
+    layer: L6
+    spec: '2.0'
   tpm:
     repo: ipsec
     subdir: packages/tpm
