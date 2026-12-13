@@ -11,10 +11,10 @@ packages:
     spec: '0.3'
     legacy: true
   aclint:
-    repo: aclint
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/aclint
+    stratum: L4
+    spec: '2.0'
   acpi:
     repo: acpi
     subdir: .
@@ -51,15 +51,15 @@ packages:
     spec: '0.3'
     legacy: true
   apic:
-    repo: apic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/apic
+    stratum: L4
+    spec: '2.0'
   aplic:
-    repo: aplic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/aplic
+    stratum: L4
+    spec: '2.0'
   ata:
     repo: ata
     subdir: .
@@ -156,10 +156,10 @@ packages:
     spec: '0.3'
     legacy: true
   ddrc:
-    repo: ddrc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/ddrc
+    stratum: L4
+    spec: '2.0'
   dma:
     repo: dma
     subdir: .
@@ -176,10 +176,10 @@ packages:
     spec: '0.3'
     legacy: true
   efuse:
-    repo: efuse
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/efuse
+    stratum: L4
+    spec: '2.0'
   ela:
     repo: ipdebug
     subdir: packages/ela
@@ -216,10 +216,10 @@ packages:
     spec: '0.3'
     legacy: true
   evunit:
-    repo: evunit
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/evunit
+    stratum: L4
+    spec: '2.0'
   fec:
     repo: fec
     subdir: .
@@ -246,10 +246,10 @@ packages:
     spec: '0.3'
     legacy: true
   gic:
-    repo: gic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/gic
+    stratum: L4
+    spec: '2.0'
   gpio:
     repo: gpio
     subdir: .
@@ -268,8 +268,8 @@ packages:
   hazard3:
     repo: hazard3
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   hda:
     repo: hda
     subdir: .
@@ -301,10 +301,10 @@ packages:
     spec: '0.3'
     legacy: true
   hyperbus:
-    repo: hyperbus
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/hyperbus
+    stratum: L4
+    spec: '2.0'
   i2c:
     repo: i2c
     subdir: .
@@ -331,10 +331,10 @@ packages:
     spec: '0.3'
     legacy: true
   imsic:
-    repo: imsic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/imsic
+    stratum: L4
+    spec: '2.0'
   index:
     repo: index
     subdir: .
@@ -383,8 +383,8 @@ packages:
   kianv:
     repo: kianv
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   kianv-soc:
     repo: kianv-soc
     subdir: .
@@ -421,10 +421,10 @@ packages:
     spec: '0.3'
     legacy: true
   lpic:
-    repo: lpic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipirq
+    subdir: packages/lpic
+    stratum: L4
+    spec: '2.0'
   lupio:
     repo: lupio
     subdir: .
@@ -456,10 +456,10 @@ packages:
     spec: '0.3'
     legacy: true
   nand:
-    repo: nand
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/nand
+    stratum: L4
+    spec: '2.0'
   ne16:
     repo: ne16
     subdir: .
@@ -546,10 +546,10 @@ packages:
     spec: '0.3'
     legacy: true
   pflash:
-    repo: pflash
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/pflash
+    stratum: L4
+    spec: '2.0'
   picorv32:
     repo: picorv32
     subdir: .
@@ -606,10 +606,10 @@ packages:
     spec: '0.3'
     legacy: true
   qmem:
-    repo: qmem
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/qmem
+    stratum: L4
+    spec: '2.0'
   rcu:
     repo: rcu
     subdir: .
@@ -626,10 +626,10 @@ packages:
     spec: '0.3'
     legacy: true
   rom:
-    repo: rom
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/rom
+    stratum: L4
+    spec: '2.0'
   rtc:
     repo: rtc
     subdir: .
@@ -638,8 +638,8 @@ packages:
   rvcore:
     repo: rvcore
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   rvdbg:
     repo: ipdebug
     subdir: packages/rvdbg
@@ -671,10 +671,10 @@ packages:
     spec: '0.3'
     legacy: true
   sdram:
-    repo: sdram
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/sdram
+    stratum: L4
+    spec: '2.0'
   sdspi:
     repo: sdspi
     subdir: .
@@ -756,10 +756,10 @@ packages:
     spec: '0.3'
     legacy: true
   sram:
-    repo: sram
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmem
+    subdir: packages/sram
+    stratum: L4
+    spec: '2.0'
   syscon:
     repo: syscon
     subdir: .
