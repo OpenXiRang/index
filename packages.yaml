@@ -103,10 +103,9 @@ packages:
     stratum: L4
     spec: '2.0'
   chipyard:
-    repo: chipyard
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: xirang
+    subdir: eco/chipyard
+    layer: L0b
     replaced_by: xirang
   cmos:
     repo: cmos
@@ -450,10 +449,9 @@ packages:
     stratum: L4
     spec: '2.0'
   litex:
-    repo: litex
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: xirang
+    subdir: eco/litex
+    layer: L0b
     replaced_by: xirang
   lpic:
     repo: ipirq
@@ -532,10 +530,9 @@ packages:
     stratum: L4
     spec: '2.0'
   opentitan:
-    repo: opentitan
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: xirang
+    subdir: eco/opentitan
+    layer: L0b
     replaced_by: xirang
   otbn:
     repo: ipsec
@@ -633,10 +630,9 @@ packages:
     stratum: L4
     spec: '2.0'
   pulp:
-    repo: pulp
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: xirang
+    subdir: eco/pulp
+    layer: L0b
     replaced_by: xirang
   pwm:
     repo: iptimer
