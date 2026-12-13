@@ -5,41 +5,47 @@ packages:
     subdir: .
     stratum: X-Ops
     spec: '2.0'
+  OpenXiRang.github.io:
+    repo: OpenXiRang.github.io
+    subdir: .
+    stratum: X-Ops
+    spec: '2.0'
   aacore:
     repo: aacore
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   aclint:
     repo: ipirq
     subdir: packages/aclint
     stratum: L4
     spec: '2.0'
   acpi:
-    repo: acpi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/acpi
+    stratum: L4
+    spec: '2.0'
   adc:
-    repo: adc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/adc
+    stratum: L4
+    spec: '2.0'
   ahci:
     repo: ahci
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: sata
   ainfo:
-    repo: ainfo
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/ainfo
+    stratum: L4
+    spec: '2.0'
   alerthdl:
-    repo: alerthdl
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/alerthdl
+    stratum: L4
+    spec: '2.0'
   amba:
     repo: amba
     subdir: .
@@ -48,8 +54,8 @@ packages:
   ao486:
     repo: ao486
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   apic:
     repo: ipirq
     subdir: packages/apic
@@ -65,6 +71,12 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: sata
+  audio:
+    repo: ipmedia
+    subdir: packages/audio
+    stratum: L4
+    spec: '2.0'
   avalon:
     repo: avalon
     subdir: .
@@ -86,95 +98,99 @@ packages:
     stratum: L4
     spec: '2.0'
   can:
-    repo: can
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/can
+    stratum: L4
+    spec: '2.0'
   chipyard:
     repo: chipyard
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: xirang
   cmos:
     repo: cmos
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: rtc
   cohdir:
     repo: ipcoh
     subdir: packages/cohdir
     stratum: L4
     spec: '2.0'
   cordic:
-    repo: cordic
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/cordic
+    stratum: L4
+    spec: '2.0'
   crc:
-    repo: crc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/crc
+    stratum: L4
+    spec: '2.0'
   croc:
     repo: croc
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   crypto:
-    repo: crypto
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/crypto
+    stratum: L4
+    spec: '2.0'
   csrng:
     repo: csrng
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: rng
   cv32e40p:
     repo: cv32e40p
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   cva6:
     repo: cva6
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   cvfpu:
-    repo: cvfpu
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/cvfpu
+    stratum: L4
+    spec: '2.0'
   cxl:
-    repo: cxl
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/cxl
+    stratum: L4
+    spec: '2.0'
   dac:
-    repo: dac
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/dac
+    stratum: L4
+    spec: '2.0'
   ddrc:
     repo: ipmem
     subdir: packages/ddrc
     stratum: L4
     spec: '2.0'
   dma:
-    repo: dma
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/dma
+    stratum: L4
+    spec: '2.0'
   dvp:
-    repo: dvp
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/dvp
+    stratum: L4
+    spec: '2.0'
   e1000:
     repo: e1000
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: eth
   efuse:
     repo: ipmem
     subdir: packages/efuse
@@ -190,51 +206,58 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: eth
   erouter:
-    repo: erouter
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/erouter
+    stratum: L4
+    spec: '2.0'
   espi:
-    repo: espi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/espi
+    stratum: L4
+    spec: '2.0'
   eswitch:
-    repo: eswitch
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/eswitch
+    stratum: L4
+    spec: '2.0'
+  eth:
+    repo: ipnet
+    subdir: packages/eth
+    stratum: L4
+    spec: '2.0'
   eth10g:
     repo: eth10g
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: eth
   etherbone:
-    repo: etherbone
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/etherbone
+    stratum: L4
+    spec: '2.0'
   evunit:
     repo: ipirq
     subdir: packages/evunit
     stratum: L4
     spec: '2.0'
   fec:
-    repo: fec
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/fec
+    stratum: L4
+    spec: '2.0'
   fft:
-    repo: fft
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/fft
+    stratum: L4
+    spec: '2.0'
   fir:
-    repo: fir
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/fir
+    stratum: L4
+    spec: '2.0'
   fpgatarget:
     repo: fpgatarget
     subdir: .
@@ -245,91 +268,99 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: simdev
   gic:
     repo: ipirq
     subdir: packages/gic
     stratum: L4
     spec: '2.0'
   gpio:
-    repo: gpio
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/gpio
+    stratum: L4
+    spec: '2.0'
   grtc:
     repo: grtc
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: rtc
   gzip:
-    repo: gzip
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/gzip
+    stratum: L4
+    spec: '2.0'
   hazard3:
     repo: hazard3
     subdir: .
     stratum: L4
     spec: '2.0'
   hda:
-    repo: hda
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/hda
+    stratum: L4
+    spec: '2.0'
   hdmi:
-    repo: hdmi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/hdmi
+    stratum: L4
+    spec: '2.0'
   hpet:
     repo: hpet
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: timer
   htif:
     repo: htif
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: simdev
   hwcore:
     repo: hwcore
     subdir: .
     spec: '0.1'
     legacy: true
+    replaced_by: xrabi
   hwpe:
-    repo: hwpe
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/hwpe
+    stratum: L4
+    spec: '2.0'
   hyperbus:
     repo: ipmem
     subdir: packages/hyperbus
     stratum: L4
     spec: '2.0'
   i2c:
-    repo: i2c
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/i2c
+    stratum: L4
+    spec: '2.0'
   i2s:
     repo: i2s
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: audio
   i3c:
     repo: i3c
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: i2c
   ibex:
     repo: ibex
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   idma:
     repo: idma
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: dma
   imsic:
     repo: ipirq
     subdir: packages/imsic
@@ -351,35 +382,36 @@ packages:
     stratum: L4
     spec: '2.0'
   ipmi:
-    repo: ipmi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/ipmi
+    stratum: L4
+    spec: '2.0'
   iso7816:
-    repo: iso7816
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/iso7816
+    stratum: L4
+    spec: '2.0'
   ivshmem:
     repo: ivshmem
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: mbox
   jesd204:
-    repo: jesd204
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/jesd204
+    stratum: L4
+    spec: '2.0'
   jpeg:
-    repo: jpeg
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/jpeg
+    stratum: L4
+    spec: '2.0'
   keymgr:
-    repo: keymgr
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/keymgr
+    stratum: L4
+    spec: '2.0'
   kianv:
     repo: kianv
     subdir: .
@@ -390,36 +422,39 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: kianv
   kmac:
     repo: kmac
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: crypto
   la500:
     repo: la500
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   lacore:
     repo: lacore
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   lcctrl:
-    repo: lcctrl
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/lcctrl
+    stratum: L4
+    spec: '2.0'
   lcdc:
-    repo: lcdc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/lcdc
+    stratum: L4
+    spec: '2.0'
   litex:
     repo: litex
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: xirang
   lpic:
     repo: ipirq
     subdir: packages/lpic
@@ -430,31 +465,32 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: simdev
   mbox:
-    repo: mbox
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/mbox
+    stratum: L4
+    spec: '2.0'
   miaow:
     repo: miaow
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   micore:
     repo: micore
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   mil1553:
-    repo: mil1553
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/mil1553
+    stratum: L4
+    spec: '2.0'
   mipi:
-    repo: mipi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipmedia
+    subdir: packages/mipi
+    stratum: L4
+    spec: '2.0'
   nand:
     repo: ipmem
     subdir: packages/nand
@@ -463,8 +499,8 @@ packages:
   ne16:
     repo: ne16
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   noc:
     repo: noc
     subdir: .
@@ -473,58 +509,61 @@ packages:
   nopp:
     repo: nopp
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   npu:
-    repo: npu
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/npu
+    stratum: L4
+    spec: '2.0'
   nvme:
-    repo: nvme
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/nvme
+    stratum: L4
+    spec: '2.0'
   obi:
     repo: obi
     subdir: .
     spec: '2.0'
     stratum: L3a
   onew:
-    repo: onew
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/onew
+    stratum: L4
+    spec: '2.0'
   opentitan:
     repo: opentitan
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: xirang
   otbn:
-    repo: otbn
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/otbn
+    stratum: L4
+    spec: '2.0'
   pattgen:
-    repo: pattgen
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/pattgen
+    stratum: L4
+    spec: '2.0'
   pcie:
-    repo: pcie
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/pcie
+    stratum: L4
+    spec: '2.0'
   pcihost:
     repo: pcihost
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: pcie
   pcs:
     repo: pcs
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: serdes
   pdkics55:
     repo: pdkics55
     subdir: .
@@ -545,6 +584,7 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: audio
   pflash:
     repo: ipmem
     subdir: packages/pflash
@@ -553,88 +593,91 @@ packages:
   picorv32:
     repo: picorv32
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   pinmux:
-    repo: pinmux
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/pinmux
+    stratum: L4
+    spec: '2.0'
   pit:
     repo: pit
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: timer
   pl011:
     repo: pl011
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: uart
   pmu:
-    repo: pmu
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/pmu
+    stratum: L4
+    spec: '2.0'
   pqc:
-    repo: pqc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/pqc
+    stratum: L4
+    spec: '2.0'
   ps2:
-    repo: ps2
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/ps2
+    stratum: L4
+    spec: '2.0'
   puf:
-    repo: puf
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/puf
+    stratum: L4
+    spec: '2.0'
   pulp:
     repo: pulp
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: xirang
   pwm:
-    repo: pwm
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/pwm
+    stratum: L4
+    spec: '2.0'
   qei:
-    repo: qei
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/qei
+    stratum: L4
+    spec: '2.0'
   qmem:
     repo: ipmem
     subdir: packages/qmem
     stratum: L4
     spec: '2.0'
   rcu:
-    repo: rcu
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/rcu
+    stratum: L4
+    spec: '2.0'
   rng:
-    repo: rng
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/rng
+    stratum: L4
+    spec: '2.0'
   rocc:
-    repo: rocc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipaccel
+    subdir: packages/rocc
+    stratum: L4
+    spec: '2.0'
   rom:
     repo: ipmem
     subdir: packages/rom
     stratum: L4
     spec: '2.0'
   rtc:
-    repo: rtc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/rtc
+    stratum: L4
+    spec: '2.0'
   rvcore:
     repo: rvcore
     subdir: .
@@ -650,26 +693,27 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: xrabi
   rvtrace:
     repo: ipdebug
     subdir: packages/rvtrace
     stratum: L4
     spec: '2.0'
   sata:
-    repo: sata
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/sata
+    stratum: L4
+    spec: '2.0'
   scsi:
-    repo: scsi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/scsi
+    stratum: L4
+    spec: '2.0'
   sdhci:
-    repo: sdhci
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/sdhci
+    stratum: L4
+    spec: '2.0'
   sdram:
     repo: ipmem
     subdir: packages/sdram
@@ -680,216 +724,247 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: sdhci
   serdes:
-    repo: serdes
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/serdes
+    stratum: L4
+    spec: '2.0'
   serv:
     repo: serv
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   simbehav:
     repo: simbehav
     subdir: .
     spec: '2.0'
     stratum: X-Target
+  simdev:
+    repo: ipsys
+    subdir: packages/simdev
+    stratum: L4
+    spec: '2.0'
   smbus:
     repo: smbus
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: i2c
   soc-amp:
-    repo: soc-amp
-    subdir: .
+    repo: examples
+    subdir: soc/amp
+    stratum: L6
     spec: '0.3'
     legacy: true
   soc-mcu:
-    repo: soc-mcu
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: examples
+    subdir: soc/mcu
+    stratum: L6
+    spec: '2.0'
   soc-mpu:
-    repo: soc-linux
-    subdir: .
+    repo: examples
+    subdir: soc/mpu
+    stratum: L6
     spec: '0.3'
     legacy: true
   soc-noc:
-    repo: soc-noc
-    subdir: .
+    repo: examples
+    subdir: soc/noc
+    stratum: L6
     spec: '0.3'
     legacy: true
   soc-router:
-    repo: soc-router
-    subdir: .
+    repo: examples
+    subdir: soc/router
+    stratum: L6
     spec: '0.3'
     legacy: true
   soc-smp:
-    repo: soc-smp
-    subdir: .
+    repo: examples
+    subdir: soc/smp
+    stratum: L6
     spec: '0.3'
     legacy: true
   soc-switch:
-    repo: soc-switch
-    subdir: .
+    repo: examples
+    subdir: soc/switch
+    stratum: L6
     spec: '0.3'
     legacy: true
   spacewire:
-    repo: spacewire
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/spacewire
+    stratum: L4
+    spec: '2.0'
   spdif:
     repo: spdif
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: audio
   spi:
-    repo: spi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/spi
+    stratum: L4
+    spec: '2.0'
   spis:
     repo: spis
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: spi
   sram:
     repo: ipmem
     subdir: packages/sram
     stratum: L4
     spec: '2.0'
   syscon:
-    repo: syscon
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/syscon
+    stratum: L4
+    spec: '2.0'
   sysrst:
     repo: sysrst
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: syscon
   tdc:
-    repo: tdc
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/tdc
+    stratum: L4
+    spec: '2.0'
   tilelink:
     repo: tilelink
     subdir: .
     spec: '2.0'
     stratum: L3a
   timer:
-    repo: timer
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/timer
+    stratum: L4
+    spec: '2.0'
   tiny-gpu:
     repo: tiny-gpu
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   tinyqv:
     repo: tinyqv
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   to2610-amp:
-    repo: to2610-amp
-    subdir: .
+    repo: examples
+    subdir: to2610/amp
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-gpu:
-    repo: to2610-gpu
-    subdir: .
+    repo: examples
+    subdir: to2610/gpu
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-kvc:
-    repo: to2610-kvc
-    subdir: .
+    repo: examples
+    subdir: to2610/kvc
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-noc:
-    repo: to2610-noc
-    subdir: .
+    repo: examples
+    subdir: to2610/noc
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-npu:
-    repo: to2610-npu
-    subdir: .
+    repo: examples
+    subdir: to2610/npu
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-router:
-    repo: to2610-router
-    subdir: .
+    repo: examples
+    subdir: to2610/router
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-rvv:
-    repo: to2610-rvv
-    subdir: .
+    repo: examples
+    subdir: to2610/rvv
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-smp:
-    repo: to2610-smp
-    subdir: .
+    repo: examples
+    subdir: to2610/smp
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-smt:
-    repo: to2610-smt
-    subdir: .
+    repo: examples
+    subdir: to2610/smt
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-soc:
-    repo: to2610-soc
-    subdir: .
+    repo: examples
+    subdir: to2610/soc
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-switch:
-    repo: to2610-switch
-    subdir: .
+    repo: examples
+    subdir: to2610/switch
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-u2s:
-    repo: to2610-u2s
-    subdir: .
+    repo: examples
+    subdir: to2610/u2s
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-whisper:
-    repo: to2610-whisper
-    subdir: .
+    repo: examples
+    subdir: to2610/whisper
+    stratum: L6
     spec: '0.3'
     legacy: true
   to2610-yolo26n:
-    repo: to2610-yolo26n
-    subdir: .
+    repo: examples
+    subdir: to2610/yolo26n
+    stratum: L6
     spec: '0.3'
     legacy: true
   tpm:
-    repo: tpm
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsec
+    subdir: packages/tpm
+    stratum: L4
+    spec: '2.0'
   tsi:
-    repo: tsi
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/tsi
+    stratum: L4
+    spec: '2.0'
   typec:
-    repo: typec
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipnet
+    subdir: packages/typec
+    stratum: L4
+    spec: '2.0'
   uart:
-    repo: uart
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipserial
+    subdir: packages/uart
+    stratum: L4
+    spec: '2.0'
   uart16550:
     repo: uart16550
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: uart
   ucie:
     repo: ucie
     subdir: .
@@ -900,26 +975,34 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: dma
   ufs:
-    repo: ufs
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipstorage
+    subdir: packages/ufs
+    stratum: L4
+    spec: '2.0'
+  usb:
+    repo: ipnet
+    subdir: packages/usb
+    stratum: L4
+    spec: '2.0'
   usb2:
     repo: usb2
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: usb
   usb3:
     repo: usb3
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: usb
   veer:
     repo: veer
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   verify:
     repo: verify
     subdir: .
@@ -928,33 +1011,34 @@ packages:
   verigpu:
     repo: verigpu
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   vga:
     repo: vga
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: lcdc
   virtio:
-    repo: virtio
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: ipsys
+    subdir: packages/virtio
+    stratum: L4
+    spec: '2.0'
   vortex:
     repo: vortex
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   wdt:
-    repo: wdt
-    subdir: .
-    spec: '0.3'
-    legacy: true
+    repo: iptimer
+    subdir: packages/wdt
+    stratum: L4
+    spec: '2.0'
   whisper:
     repo: whisper
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   wishbone:
     repo: wishbone
     subdir: .
@@ -970,11 +1054,12 @@ packages:
     subdir: .
     spec: '0.3'
     legacy: true
+    replaced_by: usb
   xiangshan:
     repo: xiangshan
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   xirang:
     repo: xirang
     subdir: .
@@ -1018,10 +1103,10 @@ packages:
   xxcore:
     repo: xxcore
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
   yolo26n:
     repo: yolo26n
     subdir: .
-    spec: '0.3'
-    legacy: true
+    stratum: L4
+    spec: '2.0'
