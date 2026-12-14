@@ -1,0 +1,60 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Install PyYAML
+        run: pip install -q pyyaml
+      - name: Validate packages.yaml schema and catalog integrity
+        run: |
+          python3 - <<'PY'
+          import pathlib, yaml
+
+          class UniqueLoader(yaml.SafeLoader):
+              pass
+          def _construct_mapping(loader, node, deep=False):
+              seen = set()
+              for k_node, _ in node.value:
+                  key = loader.construct_object(k_node, deep=deep)
+                  if key in seen:
+                      raise ValueError(f"Duplicate YAML key: {key!r}")
+                  seen.add(key)
+              return yaml.SafeLoader.construct_mapping(loader, node, deep=deep)
+          UniqueLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_mapping)
+
+          data = yaml.load(pathlib.Path("packages.yaml").read_text(encoding="utf-8"), Loader=UniqueLoader)
+          assert isinstance(data, dict) and "packages" in data, "Missing top-level packages dict"
+          pkgs = data["packages"]
+          assert isinstance(pkgs, dict) and len(pkgs) > 0, "packages dict is empty"
+
+          active = 0
+          aliases = 0
+          for name, ent in pkgs.items():
+              assert isinstance(ent, dict), f"{name}: entry must be dict"
+              assert ent.get("repo"), f"{name}: missing repo"
+              if ent.get("legacy") or ent.get("replaced_by"):
+                  aliases += 1
+                  rep = ent.get("replaced_by")
+                  if rep:
+                      assert rep in pkgs, f"{name}: replaced_by {rep!r} not in packages"
+              else:
+                  active += 1
+                  assert ent.get("spec"), f"{name}: missing spec"
+                  assert ent.get("stratum") or ent.get("layer"), f"{name}: missing stratum/layer"
+
+          readme = pathlib.Path("README.md").read_text(encoding="utf-8")
+          assert str(active) in readme, f"README.md does not mention active count {active}"
+          print(f"INDEX_OK total={len(pkgs)} active={active} aliases={aliases}")
+          PY
