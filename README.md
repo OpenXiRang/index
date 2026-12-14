@@ -8,7 +8,7 @@
 <a href="LICENSE-APACHE"><img alt="Apache-2.0" src="https://img.shields.io/badge/Apache--2.0-6D8CB5?style=flat-square"></a>
 <a href="LICENSE-MULAN"><img alt="MulanPSL-2.0" src="https://img.shields.io/badge/MulanPSL--2.0-8FC6D6?style=flat-square"></a>
 
-<sub>Map · Resolve · Audit — canonical v3 registry for 171 OpenXiRang packages.</sub>
+<sub>Map · Resolve · Audit — canonical v3 registry for 174 OpenXiRang packages.</sub>
 
 </div>
 
@@ -19,6 +19,8 @@
 <div align="center">
 <table>
 <tr><th align="center" valign="middle"><small><small>Stratum</small></small></th><th align="center" valign="middle"><small><small>Packages</small></small></th></tr>
+<tr><td align="center" valign="middle"><small><small><code>L0a</code> (1)</small></small></td><td align="center" valign="middle"><small><small><code>xrspec</code></small></small></td></tr>
+<tr><td align="center" valign="middle"><small><small><code>L0b</code> (2)</small></small></td><td align="center" valign="middle"><small><small><code>xirang</code> · <code>xrskel</code></small></small></td></tr>
 <tr><td align="center" valign="middle"><small><small><code>L1</code> (1)</small></small></td><td align="center" valign="middle"><small><small><code>xrabi</code></small></small></td></tr>
 <tr><td align="center" valign="middle"><small><small><code>L2</code> (4)</small></small></td><td align="center" valign="middle"><small><small><code>xrchan</code> · <code>xrmath</code> · <code>xrphy</code> · <code>xrtrust</code></small></small></td></tr>
 <tr><td align="center" valign="middle"><small><small><code>L3a</code> (6)</small></small></td><td align="center" valign="middle"><small><small><code>amba</code> · <code>avalon</code> · <code>obi</code> · <code>tilelink</code> · <code>ucie</code> · <code>wishbone</code></small></small></td></tr>
