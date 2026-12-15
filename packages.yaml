@@ -469,11 +469,6 @@ packages:
     subdir: packages/mbox
     stratum: L4
     spec: '2.0'
-  miaow:
-    repo: miaow
-    subdir: .
-    stratum: L4
-    spec: '2.0'
   micore:
     repo: mpcore
     subdir: .
