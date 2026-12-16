@@ -498,11 +498,6 @@ packages:
     subdir: .
     spec: '2.0'
     stratum: L3b
-  nopp:
-    repo: nopp
-    subdir: .
-    stratum: L4
-    spec: '2.0'
   npu:
     repo: ipaccel
     subdir: packages/npu
