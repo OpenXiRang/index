@@ -720,6 +720,7 @@ packages:
     subdir: packages/serdes
     stratum: L4
     spec: '2.0'
+    lang: bh
   serv:
     repo: serv
     subdir: .
