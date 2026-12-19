@@ -1095,3 +1095,53 @@ packages:
     subdir: soc/edge
     stratum: L6
     spec: '2.0'
+  isp:
+    repo: ipmedia
+    subdir: packages/isp
+    spec: '2.0'
+    stratum: L4
+  blitter:
+    repo: ipmedia
+    subdir: packages/blitter
+    spec: '2.0'
+    stratum: L4
+  dsi:
+    repo: ipmedia
+    subdir: packages/dsi
+    spec: '2.0'
+    stratum: L4
+  edp:
+    repo: ipmedia
+    subdir: packages/edp
+    spec: '2.0'
+    stratum: L4
+  opi:
+    repo: ipmem
+    subdir: packages/opi
+    spec: '2.0'
+    stratum: L4
+  lpddr4:
+    repo: ipmem
+    subdir: packages/lpddr4
+    spec: '2.0'
+    stratum: L4
+  hrpwm:
+    repo: iptimer
+    subdir: packages/hrpwm
+    spec: '2.0'
+    stratum: L4
+  sinc3:
+    repo: iptimer
+    subdir: packages/sinc3
+    spec: '2.0'
+    stratum: L4
+  canxl:
+    repo: ipserial
+    subdir: packages/canxl
+    spec: '2.0'
+    stratum: L4
+  dcls:
+    repo: ipsec
+    subdir: packages/dcls
+    spec: '2.0'
+    stratum: L4
