@@ -5,8 +5,8 @@ packages:
     subdir: .
     stratum: X-Ops
     spec: '2.0'
-  OpenXiRang.github.io:
-    repo: OpenXiRang.github.io
+  openxirang.github.io:
+    repo: openxirang.github.io
     subdir: .
     stratum: X-Ops
     spec: '2.0'
