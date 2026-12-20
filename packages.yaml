@@ -1145,3 +1145,8 @@ packages:
     subdir: packages/dcls
     spec: '2.0'
     stratum: L4
+  soc_flagship:
+    repo: examples
+    subdir: soc/flagship
+    spec: '2.0'
+    stratum: L6
