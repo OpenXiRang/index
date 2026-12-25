@@ -747,36 +747,43 @@ packages:
     subdir: soc/amp
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-mcu:
     repo: examples
     subdir: soc/mcu
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-mpu:
     repo: examples
     subdir: soc/mpu
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-noc:
     repo: examples
-    subdir: soc/noc
+    subdir: others/noc
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-router:
     repo: examples
-    subdir: soc/router
+    subdir: others/router
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-smp:
     repo: examples
     subdir: soc/smp
     layer: L6
     spec: '2.0'
+    stratum: L6
   soc-switch:
     repo: examples
-    subdir: soc/switch
+    subdir: others/switch
     layer: L6
     spec: '2.0'
+    stratum: L6
   spacewire:
     repo: ipserial
     subdir: packages/spacewire
@@ -798,6 +805,7 @@ packages:
     subdir: packages/spi/variants/spis
     layer: L4
     spec: '2.0'
+    stratum: L4
   sram:
     repo: ipmem
     subdir: packages/sram
@@ -844,71 +852,85 @@ packages:
     subdir: to2610/amp
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-gpu:
     repo: examples
     subdir: to2610/gpu
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-kvc:
     repo: examples
     subdir: to2610/kvc
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-noc:
     repo: examples
     subdir: to2610/noc
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-npu:
     repo: examples
     subdir: to2610/npu
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-router:
     repo: examples
     subdir: to2610/router
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-rvv:
     repo: examples
     subdir: to2610/rvv
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-smp:
     repo: examples
     subdir: to2610/smp
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-smt:
     repo: examples
     subdir: to2610/smt
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-soc:
     repo: examples
     subdir: to2610/soc
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-switch:
     repo: examples
     subdir: to2610/switch
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-u2s:
     repo: examples
     subdir: to2610/u2s
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-whisper:
     repo: examples
     subdir: to2610/whisper
     layer: L6
     spec: '2.0'
+    stratum: L6
   to2610-yolo26n:
     repo: examples
     subdir: to2610/yolo26n
     layer: L6
     spec: '2.0'
+    stratum: L6
   tpm:
     repo: ipsec
     subdir: packages/tpm
@@ -1090,6 +1112,7 @@ packages:
     subdir: .
     layer: L5
     spec: '2.0'
+    stratum: L5
   soc-iot:
     repo: examples
     subdir: soc/iot
@@ -1155,3 +1178,15 @@ packages:
     subdir: soc/flagship
     spec: '2.0'
     stratum: L6
+  soc-eth:
+    repo: examples
+    subdir: to2610/soc/soc-eth
+    layer: L6
+    stratum: L6
+    spec: '2.0'
+  soc-io:
+    repo: examples
+    subdir: to2610/soc/soc-io
+    layer: L6
+    stratum: L6
+    spec: '2.0'
