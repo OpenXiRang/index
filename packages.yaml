@@ -721,6 +721,11 @@ packages:
     subdir: .
     stratum: L4
     spec: '2.0'
+  shoumu:
+    repo: shoumu
+    subdir: .
+    stratum: L0b
+    spec: '2.0'
   simbehav:
     repo: simbehav
     subdir: .
