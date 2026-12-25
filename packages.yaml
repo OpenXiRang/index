@@ -748,6 +748,12 @@ packages:
     layer: L6
     spec: '2.0'
     stratum: L6
+  soc-hetero5:
+    repo: examples
+    subdir: soc/hetero5
+    layer: L6
+    spec: '2.0'
+    stratum: L6
   soc-mcu:
     repo: examples
     subdir: soc/mcu
