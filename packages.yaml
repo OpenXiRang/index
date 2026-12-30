@@ -20,6 +20,11 @@ packages:
     subdir: packages/aclint
     stratum: L4
     spec: '2.0'
+  acmp:
+    repo: iptimer
+    subdir: packages/acmp
+    stratum: L4
+    spec: '2.0'
   acpi:
     repo: ipsys
     subdir: packages/acpi
@@ -1134,6 +1139,11 @@ packages:
     subdir: packages/isp
     spec: '2.0'
     stratum: L4
+  ble:
+    repo: ipnet
+    subdir: packages/ble
+    stratum: L4
+    spec: '2.0'
   blitter:
     repo: ipmedia
     subdir: packages/blitter
